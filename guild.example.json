@@ -1,0 +1,96 @@
+{
+  "guildId": "PASTE_SERVER_ID",
+  "timeZone": "America/New_York",
+  "phoneRegion": "US",
+  "off": [],
+  "brand": {
+    "serverName": "Our Community",
+    "botName": "White Label Bot",
+    "color": "#e8743b"
+  },
+  "links": [],
+  "accounts": {
+    "platform": "",
+    "linking": false
+  },
+  "allowedIps": [],
+  "inviteUrl": "",
+  "websiteUrl": "",
+  "moderation": {
+    "mode": "observe",
+    "doxxMode": "observe",
+    "raidJoins": 8
+  },
+  "channels": {
+    "appeals": "",
+    "welcome": "PASTE_CHANNEL_ID",
+    "rules": "PASTE_CHANNEL_ID",
+    "general": "PASTE_CHANNEL_ID",
+    "help": "PASTE_CHANNEL_ID",
+    "bugReports": "PASTE_CHANNEL_ID",
+    "feedback": "PASTE_CHANNEL_ID",
+    "modLog": "PASTE_CHANNEL_ID",
+    "modChat": "PASTE_CHANNEL_ID",
+    "teamChat": "PASTE_CHANNEL_ID",
+    "recruiting": "PASTE_CHANNEL_ID",
+    "recruitingReview": "PASTE_CHANNEL_ID",
+    "jail": "PASTE_CHANNEL_ID",
+    "tickets": "PASTE_CHANNEL_ID",
+    "polls": "PASTE_CHANNEL_ID",
+    "commands": "PASTE_CHANNEL_ID",
+    "levels": "PASTE_CHANNEL_ID",
+    "events": "PASTE_CHANNEL_ID",
+    "giveaways": "PASTE_CHANNEL_ID",
+    "memberLogs": "PASTE_CHANNEL_ID",
+    "messageLogs": "PASTE_CHANNEL_ID",
+    "counting": "PASTE_CHANNEL_ID",
+    "starboard": "PASTE_CHANNEL_ID",
+    "honeypot": "PASTE_CHANNEL_ID",
+    "staffChangelog": "PASTE_CHANNEL_ID",
+    "media": "PASTE_CHANNEL_ID",
+    "partnerships": "PASTE_CHANNEL_ID"
+  },
+  "roles": {
+    "weeklyYapper": "",
+    "owner": "PASTE_ROLE_ID",
+    "developer": "PASTE_ROLE_ID",
+    "headAdmin": "PASTE_ROLE_ID",
+    "admin": "PASTE_ROLE_ID",
+    "headMod": "PASTE_ROLE_ID",
+    "srMod": "PASTE_ROLE_ID",
+    "moderator": "PASTE_ROLE_ID",
+    "trialMod": "PASTE_ROLE_ID",
+    "helper": "PASTE_ROLE_ID",
+    "trialHelper": "PASTE_ROLE_ID",
+    "builder": "PASTE_ROLE_ID",
+    "trialBuilder": "PASTE_ROLE_ID",
+    "media": "PASTE_ROLE_ID",
+    "staff": "PASTE_ROLE_ID",
+    "staffDivider": "PASTE_ROLE_ID",
+    "member": "PASTE_ROLE_ID",
+    "jail": "PASTE_ROLE_ID",
+    "polls": "PASTE_ROLE_ID",
+    "eventPing": "PASTE_ROLE_ID",
+    "giveawayPing": "PASTE_ROLE_ID"
+  },
+  "noXpChannels": [],
+  "levelRoles": {
+    "5": "PASTE_ROLE_ID"
+  },
+  "xpBoosters": {
+    "boosting": 1.5,
+    "roles": {},
+    "channels": {}
+  },
+  "memberDividers": [],
+  "roleMenus": {
+    "channel": "",
+    "menus": []
+  },
+  "streams": {
+    "channel": "",
+    "pingRole": "",
+    "youtube": [],
+    "twitch": []
+  }
+}
